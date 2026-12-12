@@ -1,0 +1,2 @@
+Put emulator files here, for example sodium64.z64 or gb.v64.
+See "Pocket Pop 64 - read me.txt" at the top of the card.

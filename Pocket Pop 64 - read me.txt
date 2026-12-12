@@ -1,0 +1,89 @@
+POCKET POP 64 1.0.0 for SummerCart64
+====================================
+
+An ES-DE style front end for the SummerCart64 in the look of the Pocket
+Pop theme, by Ben Dawson (Bentendo). Built on sc64-savestates by John
+Steinmeyer, so N64 games can also have save states, suspend and resume,
+a virtual Controller Pak, slow motion, FreeCam and screenshots taken in
+the game.
+
+The full guide is on the console: Start > User guide.
+
+
+INSTALL
+-------
+1. Back up your SD card and keep your current sc64menu.n64 somewhere safe.
+2. Copy everything in this zip to the top of the SD card. It replaces
+   sc64menu.n64 and adds a menu folder.
+3. Put your games anywhere on the card, in any folders (not inside menu).
+4. Switch on. Pocket Pop 64 looks through the card and opens on the
+   systems screen. A system appears once a game for it is found:
+     Nintendo 64  .z64 .n64 .v64 .rom     64DD          .ndd
+     NES          .nes                    Super Nintendo .sfc .smc
+     Game Boy     .gb                     Game Boy Color .gbc
+     Master System .sms   Game Gear .gg   SG-1000 .sg   Channel F .chf
+     MSX          .mx1 .mx2               ZX Spectrum   .rzx
+To go back to the stock menu, put your old sc64menu.n64 back.
+
+
+ARTWORK AND GAME DETAILS
+------------------------
+Pocket Pop 64 reads ES-DE's layout. Copy scraped media and gamelists to
+  menu/pocketpop/media/<system>/<type>/<ROM name>.png (or .jpg)
+  menu/pocketpop/gamelists/<system>/gamelist.xml
+<system>: n64 n64dd nes snes gb gbc mastersystem gamegear sg-1000
+          channelf msx zxspectrum
+<type>:   covers miximages screenshots titlescreens marquees 3dboxes
+          physicalmedia
+Names don't have to match the ROMs exactly. Smaller pictures load
+faster: the pocketpop64_prep tool on the release page shrinks a whole
+ES-DE or Skraper media folder. Then Start > Rescan SD card.
+
+
+EMULATORS
+---------
+Not included. Copy them to menu/emulators/ :
+  NES                                neon64bu.rom
+  Super Nintendo                     sodium64.z64
+  Game Boy / Game Boy Color          gb.v64 / gbc.v64
+  Master System, Game Gear, SG-1000  smsPlus64.z64
+  Channel F                          Press-F.z64
+
+
+BUTTONS
+-------
+Menu:  D-pad move   A open/choose   B back   Z favourite   R layout
+       L screenshot of the menu     Start Pocket Pop 64 menu
+Ready to Play:  A start   B back   Left/Right picture   R game options
+In a game (with Save States on for that game):
+       L + R + Up save   L + R + Down load   R + Z + Start slot panel
+
+
+SAVE STATES
+-----------
+Need an Expansion Pak. On the Ready to Play screen press R, then
+Save States > Enabled. Each slot is an 8 MiB file in sd:/savestates/,
+and a game keeps six empty slots ready. Screenshots (menu and game) go
+in sd:/screenshots/<ROM name>/ and are shown by Start > Screenshots.
+The user guide has a page for each feature.
+
+
+FILES POCKET POP 64 MAKES
+-------------------------
+menu/pocketpop/theme.ini       your settings
+menu/pocketpop/favorites.txt   favourites
+menu/pocketpop/history.txt     last played
+menu/pocketpop/scan-log.txt    what the last scan found
+menu/pocketpop/cache/          shrunk copies of very large pictures
+
+
+LICENCES AND CREDITS
+--------------------
+Menu code: GNU AGPL-3.0 (LICENSE.md). Source code:
+  the GitHub repository this release comes from.
+Pocket Pop pictures and sounds: (c) Ben Dawson (Bentendo), CC BY-NC-SA
+4.0; Pocket Pop pixel fonts CC0 1.0 (ASSETS-LICENSE.md).
+Save states and the in-game features: sc64-savestates by John Steinmeyer.
+Menu: N64FlashcartMenu by Polprzewodnikowy, networkfusion and contributors.
+Built with libdragon. Not affiliated with Nintendo, the SummerCart64
+project or ES-DE.

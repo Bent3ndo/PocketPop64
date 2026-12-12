@@ -1,0 +1,2 @@
+Scraped artwork goes here: menu/pocketpop/media/<system>/<type>/<ROM name>.png
+See "Pocket Pop 64 - read me.txt" at the top of the card.

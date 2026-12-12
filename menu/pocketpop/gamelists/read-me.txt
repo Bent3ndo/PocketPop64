@@ -1,0 +1,1 @@
+ES-DE gamelists go here: menu/pocketpop/gamelists/<system>/gamelist.xml
